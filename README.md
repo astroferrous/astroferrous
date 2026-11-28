@@ -10,4 +10,4 @@ Learning Java for fun through basic RuneLite plugins
 - https://github.com/astroferrous/personalized-friend-sounds
 
 My first community event!
-https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/
+- https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/

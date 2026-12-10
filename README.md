@@ -1,12 +1,74 @@
-## Howdy
-I'm Astro:
-Former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS:
-- https://www.runeprofile.com/Astroferrous
+## Howdy 👋
 
-My official RuneLite plugins:
-- https://github.com/astroferrous/happy-jewelry
-- https://github.com/astroferrous/personalized-friend-sounds
+I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS.
 
-My community OSRS bingo events:
-- https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/
-- https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/
+[![RuneProfile](https://img.shields.io/badge/RuneProfile-Astroferrous-c8a24a?style=flat-square)](https://www.runeprofile.com/Astroferrous)
+
+---
+
+### 🔌 Official RuneLite plugins
+
+| Plugin | What it does |
+|---|---|
+| [**Happy Jewelry**](https://github.com/astroferrous/happy-jewelry) | Plays a sound to let you know your jewelry enjoyed being rubbed. |
+| [**Personalized Friend Sounds**](https://github.com/astroferrous/personalized-friend-sounds) | Set a custom sound and overhead text for each friend, played when they show up near you. |
+
+---
+
+### 🦈 LoanSharks community events
+
+Event sites I designed and built for the LoanSharks clan, hosted on GitHub Pages.
+
+#### 🎄 Coxmas 2026: Chambers of Xeric bingo
+
+A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboard. Progress syncs from a Google Sheet, kill counts come from Wise Old Man, and the winners' podium shows each player's own 3D character from RuneProfile.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/">
+    <img src="cox-board.gif" alt="Coxmas bingo board: a snowball fight with the Great Olm's head, then tiles flipping to show their rules">
+  </a>
+  <br><sub><b>Bingo board</b>: click a tile to flip it to its rules</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/progress.html">
+    <img src="cox-leaderboard.png" alt="Coxmas clan progress leaderboard with a mini bingo card for each player">
+  </a>
+  <br><sub><b>Live leaderboard</b>: every player's card, synced from the sheet</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html">
+    <img src="podium.gif" alt="Coxmas bingo winners podium with spinning player models">
+  </a>
+  <br><sub><b>Winners podium</b>: players' own RuneProfile models</sub>
+</td>
+</tr>
+</table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
+
+#### 🩸 Escape the Theatre: Theatre of Blood
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/">
+    <img src="tob.gif" alt="Escape the Theatre haunted mansion with four rooms">
+  </a>
+</td>
+<td width="50%" valign="top">
+
+A Halloween escape-room event. Every player has a personal board: clear raid tiles to finish rooms, earn Skeleton Key fragments, then unlock Verzik's Throne Room to escape.
+
+Progress syncs live from a Google Sheet, with a full clan leaderboard.
+
+[Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Leaderboard](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
+
+</td>
+</tr>
+</table>
+
+---
+
+<sub>Built with HTML, CSS and JavaScript · three.js · Google Sheets · Wise Old Man and RuneProfile APIs · GitHub Pages</sub>

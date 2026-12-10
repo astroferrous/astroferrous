@@ -1,8 +1,6 @@
 ## Howdy 👋
 
-I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS.
-
-[![RuneProfile](https://img.shields.io/badge/RuneProfile-Astroferrous-c8a24a?style=flat-square)](https://www.runeprofile.com/Astroferrous)
+I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS and utilize harness engineering to generate creative analytics and events
 
 ---
 
@@ -10,18 +8,18 @@ I'm **Astro**: former NASA astrophysicist turned data analytics software dev who
 
 | Plugin | What it does |
 |---|---|
-| [**Happy Jewelry**](https://github.com/astroferrous/happy-jewelry) | Plays a sound to let you know your jewelry enjoyed being rubbed. |
-| [**Personalized Friend Sounds**](https://github.com/astroferrous/personalized-friend-sounds) | Set a custom sound and overhead text for each friend, played when they show up near you. |
+| [**Happy Jewelry**](https://github.com/astroferrous/happy-jewelry) | Plays a sound when your jewelry gets tickled |
+| [**Personalized Friend Sounds**](https://github.com/astroferrous/personalized-friend-sounds) | Set a custom sound and overhead text for each friend when they show up near you |
 
 ---
 
 ### 🦈 LoanSharks community events
 
-Event sites I designed and built for the LoanSharks OSRS clan, hosted on GitHub Pages.
+Event websites I designed and built for the LoanSharks OSRS clan:
 
 #### 🎄 Coxmas 2026: Chambers of Xeric Solo-Board Bingo
 
-A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboard. Progress syncs from a Google Sheet, kill counts come from Wise Old Man, and the winners' podium shows each player's own 3D character from RuneProfile.
+A clan bingo for CoX with an advent calendar and a live leaderboard. Progress syncs from a Google Sheet, kill counts come from Wise Old Man, and the winners' podium shows each player's own 3D character from RuneProfile
 
 <table>
 <tr>

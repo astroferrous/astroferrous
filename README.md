@@ -17,9 +17,9 @@ I'm **Astro**: former NASA astrophysicist turned data analytics software dev who
 
 ### 🦈 LoanSharks community events
 
-Event sites I designed and built for the LoanSharks clan, hosted on GitHub Pages.
+Event sites I designed and built for the LoanSharks OSRS clan, hosted on GitHub Pages.
 
-#### 🎄 Coxmas 2026: Chambers of Xeric bingo
+#### 🎄 Coxmas 2026: Chambers of Xeric Solo-Board Bingo
 
 A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboard. Progress syncs from a Google Sheet, kill counts come from Wise Old Man, and the winners' podium shows each player's own 3D character from RuneProfile.
 
@@ -48,7 +48,7 @@ A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboa
 
 [Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
 
-#### 🩸 Escape the Theatre: Theatre of Blood
+#### 🩸 Escape the Theatre: Theatre of Blood Haunted House Escape Room Solo-Board Bingo
 
 <table>
 <tr>
@@ -59,7 +59,7 @@ A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboa
 </td>
 <td width="50%" valign="top">
 
-A Halloween escape-room event. Every player has a personal board: clear raid tiles to finish rooms, earn Skeleton Key fragments, then unlock Verzik's Throne Room to escape.
+A ToB escape-room event. Every player has a personal board: clear raid tiles to finish rooms, earn Skeleton Key fragments as dry-protection, then unlock Verzik's Throne Room to escape.
 
 Progress syncs live from a Google Sheet, with a full clan leaderboard.
 

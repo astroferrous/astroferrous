@@ -25,23 +25,31 @@ A clan bingo for Chambers of Xeric, with an advent calendar and a live leaderboa
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/">
     <img src="cox-board.gif" alt="Coxmas bingo board: a snowball fight with the Great Olm's head, then tiles flipping to show their rules">
   </a>
   <br><sub><b>Bingo board</b>: click a tile to flip it to its rules</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/progress.html">
     <img src="cox-leaderboard.png" alt="Coxmas clan progress leaderboard with a mini bingo card for each player">
   </a>
   <br><sub><b>Live leaderboard</b>: every player's card, synced from the sheet</sub>
 </td>
-<td width="33%" align="center" valign="top">
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html">
     <img src="podium.gif" alt="Coxmas bingo winners podium with spinning player models">
   </a>
-  <br><sub><b>Winners podium</b>: players' own RuneProfile models</sub>
+  <br><sub><b>Bingo winners</b>: players' own RuneProfile models</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html#kc">
+    <img src="podium-kc.gif" alt="Top 5 Chambers of Xeric KC podium with spinning player models">
+  </a>
+  <br><sub><b>Top 5 event KC</b>: standings from Wise Old Man</sub>
 </td>
 </tr>
 </table>

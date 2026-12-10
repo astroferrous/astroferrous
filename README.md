@@ -68,8 +68,6 @@ Progress syncs live from a Google Sheet, with a full clan leaderboard.
 
 ---
 
-<sub>Built with HTML, CSS and JavaScript · three.js · Google Sheets · Wise Old Man and RuneProfile APIs · GitHub Pages</sub>
-
 ### 🔌 Official RuneLite plugins
 
 | Plugin | What it does |
@@ -78,3 +76,5 @@ Progress syncs live from a Google Sheet, with a full clan leaderboard.
 | [**Personalized Friend Sounds**](https://github.com/astroferrous/personalized-friend-sounds) | Set a custom sound and overhead text for each friend when they show up near you |
 
 ---
+
+<sub>Built with HTML, CSS and JavaScript · three.js · Google Sheets · Wise Old Man and RuneProfile APIs · GitHub Pages</sub>

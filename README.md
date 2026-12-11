@@ -72,7 +72,7 @@ A team battleship race. Fleets complete bounties to earn ammo, then fire at thei
 
 The Chart Room shows the standings and each fleet's pirate chart, ammo and ships. The Bounty Board tracks every claim and the Hunt Log records each shot, all synced from a Google Sheet.
 
-[Live site](https://astroferrous.github.io/LoanSharks-Fleet-Royale/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Fleet-Royale/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Fleet-Royale/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Fleet-Royale/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Fleet-Royale)
+[Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
 ---
 

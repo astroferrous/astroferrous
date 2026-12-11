@@ -66,13 +66,13 @@ Progress syncs live from a Google Sheet, with a full clan leaderboard.
 </tr>
 </table>
 
-#### ⚓ Fleet Royale: Battleship Bingo
+#### ☠️ Pirate Hunt: Battleship Bingo
 
-A team battleship event. Fleets complete bounties to earn ammo, then fire on each other's hidden fleets one square at a time. The last fleet afloat wins.
+A team battleship race. Fleets complete bounties to earn ammo, then fire at their own hidden pirate fleet one square at a time. Every team gets a different random layout that only the host knows, so nobody can team up or share answers. The first fleet to sink every pirate ship wins.
 
-The War Room shows each fleet's Damage Report, ammo and ships. The Bounty Board tracks every claim and the Battle Log records each shot, all synced from a Google Sheet.
+The Chart Room shows the standings and each fleet's pirate chart, ammo and ships. The Bounty Board tracks every claim and the Hunt Log records each shot, all synced from a Google Sheet.
 
-[Live site](https://astroferrous.github.io/LoanSharks-Fleet-Royale/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Fleet-Royale/bounties.html) · [Battle Log](https://astroferrous.github.io/LoanSharks-Fleet-Royale/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Fleet-Royale/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Fleet-Royale)
+[Live site](https://astroferrous.github.io/LoanSharks-Fleet-Royale/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Fleet-Royale/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Fleet-Royale/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Fleet-Royale/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Fleet-Royale)
 
 ---
 

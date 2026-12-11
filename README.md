@@ -51,24 +51,38 @@ A clan bingo for CoX with an advent calendar and a live leaderboard. Progress sy
 
 #### 🩸 Escape the Theatre: Theatre of Blood Haunted House Escape Room Solo-Board Bingo
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/">
-    <img src="tob.gif" alt="Escape the Theatre haunted mansion with four rooms">
-  </a>
-</td>
-<td width="50%" valign="top">
-
 A ToB escape-room event. Every player has a personal board: clear raid tiles to finish rooms, earn Skeleton Key fragments as dry-protection, then unlock Verzik's Throne Room to escape.
 
-Progress syncs live from a Google Sheet, with a full clan leaderboard.
+The site plays like the game client. Each room has its ToB boss, whose health bar drains as tiles are completed. Tiles use quest-list colours, keys sit in inventory slots, and new progress shows up in an OSRS-style chatbox, with a level-up pop-up when you clear a room.
 
-[Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Leaderboard](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
+Progress syncs live from a Google Sheet, with a hiscores-style clan leaderboard.
 
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/">
+    <img src="tob.gif" alt="Escape the Theatre haunted mansion: clicking through the rooms shows each ToB boss and its health bar, then a tile completes, the Maiden is defeated and a level-up window pops with fireworks">
+  </a>
+  <br><sub><b>Haunted house</b>: four rooms, four bosses, and a level-up when a room falls</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html">
+    <img src="tob-hiscores.png" alt="Escape the Theatre hiscores: each player's rank, mini board, fragments, tiles, KC and progress">
+  </a>
+  <br><sub><b>Hiscores</b>: every player's board, fragments and KC</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html">
+    <img src="tob-bosses.png" alt="A player's rooms: Sotetseg defeated in the Candy Vault, and Verzik's health bar half drained in the Throne Room">
+  </a>
+  <br><sub><b>Boss bars</b>: tiles in quest colours, bosses drained by progress</sub>
 </td>
 </tr>
 </table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Leaderboard](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
 
 #### ☠️ Pirate Hunt: Battleship Bingo
 

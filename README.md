@@ -101,6 +101,39 @@ Ammo, shots and standings sync live from a Google Sheet.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
+#### 🃏 Card Sharks: Poker Bingo
+
+A team bingo where the board is a deck of cards. Every card is an OSRS drop to chase: the suit is the kind of content (bosses, raids, skilling, clues) and the rank is how hard it is, from a quick 2 up to a big-flex Ace. Pets are wild jokers. Each card scores its rank, and the site deals every team's cards into poker hands that earn bonuses on top. The team with the most points takes the pot.
+
+Cards, hands and standings sync live from a Google Sheet.
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/">
+    <img src="card-sharks-table.gif" alt="Card Sharks Card Table: three teams' cards are dealt into poker hands as drops come in, and the chip count changes">
+  </a>
+  <br><sub><b>Card Table</b>: every drop becomes a card, and the hands build themselves</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/#deck">
+    <img src="card-sharks-deck.gif" alt="The Deck: a 4 by 13 board of OSRS drops as playing cards, highlighting each team's cards in turn, then showing a card's details">
+  </a>
+  <br><sub><b>The Deck</b>: 52 drops plus two pet jokers, and who holds each one</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/#rules">
+    <img src="card-sharks-rules.png" alt="Card Sharks house rules with the suits, the scoring and a royal flush on a felt table">
+  </a>
+  <br><sub><b>House Rules</b>: the suits, the scoring and the hand bonuses</sub>
+</td>
+</tr>
+</table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [The Deck](https://astroferrous.github.io/LoanSharks-Card-Sharks/#deck) · [Dealer Log](https://astroferrous.github.io/LoanSharks-Card-Sharks/#log) · [Rules](https://astroferrous.github.io/LoanSharks-Card-Sharks/#rules) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
+
 ---
 
 ### 🔌 Official RuneLite plugins

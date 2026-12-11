@@ -2,6 +2,8 @@
 
 I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS and utilize harness engineering to generate creative analytics and community events entirely open-sourced. 
 
+OSRS bingo events don't have to be a boring square board of "kill boss X times or get Y drop". You can spice up your events with thematical "boards" utilizing the same exact tiles you came up with for your square board. The in-game tasks are the same, but the event presentation and progression is unique.
+
 Please reach out if you would like events planned and/or hosted by me for your group.
 
 ---

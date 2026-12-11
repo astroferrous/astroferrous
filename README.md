@@ -70,7 +70,32 @@ Progress syncs live from a Google Sheet, with a full clan leaderboard.
 
 A team battleship race. Fleets complete bounties to earn ammo, then fire at their own hidden pirate fleet one square at a time. Every team gets a different random layout that only the host knows, so nobody can team up or share answers. The first fleet to sink every pirate ship wins.
 
-The Chart Room shows the standings and each fleet's pirate chart, ammo and ships. The Bounty Board tracks every claim and the Hunt Log records each shot, all synced from a Google Sheet.
+Ammo, shots and standings sync live from a Google Sheet.
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/">
+    <img src="pirate-hunt-race.gif" alt="Pirate Hunt Chart Room: three fleets' pirate charts fill with hits and misses as the standings change, until one fleet sinks its whole pirate fleet">
+  </a>
+  <br><sub><b>Chart Room</b>: three fleets race on their own pirate charts, with live standings</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/">
+    <img src="pirate-hunt-chart.gif" alt="One fleet's pirate chart filling shot by shot as pirate ships sink">
+  </a>
+  <br><sub><b>Pirate chart</b>: every shot lands live, and sunk ships are revealed</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html">
+    <img src="pirate-hunt-rules.png" alt="Pirate Hunt rules page showing the hunt, the Admirals and the five pirate ships">
+  </a>
+  <br><sub><b>Hunter's Code</b>: the rules and the pirate fleet</sub>
+</td>
+</tr>
+</table>
 
 [Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 

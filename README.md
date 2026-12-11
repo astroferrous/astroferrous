@@ -1,6 +1,6 @@
 ## Howdy 👋
 
-I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS and utilize harness engineering to generate creative analytics and community events. 
+I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS and utilize harness engineering to generate creative analytics and community events entirely open-sourced. 
 
 Please reach out if you would like events planned and/or hosted by me for your group.
 

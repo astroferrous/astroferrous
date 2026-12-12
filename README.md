@@ -150,6 +150,39 @@ Cards, hands and standings sync live from a Google Sheet.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [The Deck](https://astroferrous.github.io/LoanSharks-Card-Sharks/#deck) · [Dealer Log](https://astroferrous.github.io/LoanSharks-Card-Sharks/#log) · [Rules](https://astroferrous.github.io/LoanSharks-Card-Sharks/#rules) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
 
+#### 🎲 Landlords: Board-Game Bingo
+
+A team race around a 40-space board of OSRS bosses, raids and minigames. Drops on the Bounty Board earn dice rolls, and each team's Captain rolls on the site to move its token. Land on an open space and complete its claim task to own it, upgrade it with more drops, and charge rent to every team that lands there. Shark Cards, jail and the Grand Exchange pile keep it swingy. The team with the highest net worth when the event ends wins.
+
+The dice are rolled by the event sheet, so nobody can reroll, and rent, cards and standings work themselves out live.
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Landlords/">
+    <img src="landlords-board.gif" alt="Landlords board: four teams roll round the board one turn at a time, claiming and upgrading spaces as net worth standings change">
+  </a>
+  <br><sub><b>The Board</b>: every roll moves a token, and claimed spaces show their owner and rent</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Landlords/#dice">
+    <img src="landlords-dice.png" alt="The Dice Table: a Captain's roll of 4 and 3 lands on The Gauntlet, with its claim task and the team's latest rolls">
+  </a>
+  <br><sub><b>Dice Table</b>: Captains sign in with a passphrase and roll</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Landlords/#rules">
+    <img src="landlords-rules.png" alt="Landlords house rules: earning rolls, claiming spaces, upgrades and rent, Shark Cards and winning">
+  </a>
+  <br><sub><b>House Rules</b>: claims, rent, Shark Cards and jail</sub>
+</td>
+</tr>
+</table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Landlords/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Landlords/#bounties) · [Ledger](https://astroferrous.github.io/LoanSharks-Landlords/#ledger) · [Rules](https://astroferrous.github.io/LoanSharks-Landlords/#rules) · [Repo](https://github.com/astroferrous/LoanSharks-Landlords)
+
 ---
 
 ### 🔌 Official RuneLite plugins

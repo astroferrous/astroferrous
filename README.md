@@ -25,10 +25,6 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="100%"></a>
 
-**Coxmas 2026 · Chambers of Xeric solo-board bingo**
-
-A per-player bingo for CoX with an advent calendar and a live leaderboard.
-
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
@@ -64,10 +60,6 @@ A per-player bingo for CoX with an advent calendar and a live leaderboard.
 
 <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/"><img src="banner-tob.png" alt="Escape the Theatre" width="100%"></a>
 
-**Theatre of Blood haunted house escape room · solo-board bingo**
-
-A per-player ToB escape-room event.
-
 <table>
 <tr>
 <td colspan="2" align="center" valign="top">
@@ -96,10 +88,6 @@ A per-player ToB escape-room event.
 [Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
 
 <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="100%"></a>
-
-**Battleship bingo · team event**
-
-A team battleship race.
 
 <table>
 <tr>
@@ -130,10 +118,6 @@ A team battleship race.
 
 <a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/"><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="100%"></a>
 
-**Poker bingo · team event**
-
-A team bingo where the board is a deck of cards and the best hands win.
-
 <table>
 <tr>
 <td colspan="2" align="center" valign="top">
@@ -162,10 +146,6 @@ A team bingo where the board is a deck of cards and the best hands win.
 [Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
 
 <a href="https://astroferrous.github.io/LoanSharks-Landlords/"><img src="banner-landlords.png" alt="LoanSharks Landlords" width="100%"></a>
-
-**Board-game bingo · team event**
-
-A team bingo based on 40-tile Monopoly.
 
 <table>
 <tr>

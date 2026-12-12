@@ -1,12 +1,23 @@
 ## Howdy 👋
 
-I'm **Astro**: former NASA astrophysicist turned data analytics software dev who likes to click pixels in OSRS and utilize harness engineering to generate creative analytics and community events entirely open-sourced. 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-OSRS bingo events don't have to be a boring square board of "kill boss X times or get Y drop". You can spice up your events with thematical "boards" utilizing the same exact tiles you came up with for your square board. The in-game tasks are the same, but the event presentation and progression is unique.
+I'm **Astro**, a former NASA astrophysicist turned data analytics software developer who likes to click pixels in OSRS.
 
-Please reach out if you would like events planned and/or hosted by me for your group.
+I use harness engineering to build creative analytics and community events, all of them open source.
 
----
+📬 **Want a custom event for your group?** Reach out and I'll plan it, host it, or both.
+
+</td>
+<td width="50%" valign="top">
+
+My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill boss X times" or "get drop Y". The same tiles can power a themed board instead: a haunted house, a battleship hunt, a poker table or a board game.
+
+</td>
+</tr>
+</table>
 
 ### 🦈 LoanSharks community events
 
@@ -14,7 +25,7 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 #### 🎄 Coxmas 2026: Chambers of Xeric Solo-Board Bingo
 
-A clan bingo for CoX with an advent calendar and a live leaderboard. Progress syncs from a Google Sheet, kill counts come from Wise Old Man, and the winners' podium shows each player's own 3D character from RuneProfile
+A per-player bingo for CoX with an advent calendar and a live leaderboard.
 
 <table>
 <tr>
@@ -51,11 +62,7 @@ A clan bingo for CoX with an advent calendar and a live leaderboard. Progress sy
 
 #### 🩸 Escape the Theatre: Theatre of Blood Haunted House Escape Room Solo-Board Bingo
 
-A ToB escape-room event. Every player has a personal board: clear raid tiles to finish rooms, earn Skeleton Key fragments as dry-protection, then unlock Verzik's Throne Room to escape.
-
-The site plays like the game client. Each room has its ToB boss, whose health bar drains as tiles are completed. Tiles use quest-list colours, keys sit in inventory slots, and new progress shows up in an OSRS-style chatbox, with a level-up pop-up when you clear a room.
-
-Progress syncs live from a Google Sheet, with a hiscores-style clan leaderboard.
+A per-player ToB escape-room event.
 
 <table>
 <tr>
@@ -82,13 +89,11 @@ Progress syncs live from a Google Sheet, with a hiscores-style clan leaderboard.
 </tr>
 </table>
 
-[Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Leaderboard](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
+[Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
 
 #### ☠️ Pirate Hunt: Battleship Bingo
 
-A team battleship race. Fleets complete bounties to earn ammo, then fire at their own hidden pirate fleet one square at a time. Every team gets a different random layout that only the host knows, so nobody can team up or share answers. The first fleet to sink every pirate ship wins.
-
-Ammo, shots and standings sync live from a Google Sheet.
+A team battleship race.
 
 <table>
 <tr>
@@ -115,13 +120,11 @@ Ammo, shots and standings sync live from a Google Sheet.
 </tr>
 </table>
 
-[Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html) · [Hunt Log](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/log.html) · [Rules](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
+[Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
 #### 🃏 Card Sharks: Poker Bingo
 
-A team bingo where the board is a deck of cards. Every card is an OSRS drop to chase: the suit is the kind of content (bosses, raids, skilling, clues) and the rank is how hard it is, from a quick 2 up to a big-flex Ace. Pets are wild jokers. Each card scores its rank, and the site deals every team's cards into poker hands that earn bonuses on top. The team with the most points takes the pot.
-
-Cards, hands and standings sync live from a Google Sheet.
+A team bingo where the board is a deck of cards and the best hands win.
 
 <table>
 <tr>
@@ -148,13 +151,11 @@ Cards, hands and standings sync live from a Google Sheet.
 </tr>
 </table>
 
-[Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [The Deck](https://astroferrous.github.io/LoanSharks-Card-Sharks/#deck) · [Dealer Log](https://astroferrous.github.io/LoanSharks-Card-Sharks/#log) · [Rules](https://astroferrous.github.io/LoanSharks-Card-Sharks/#rules) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
+[Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
 
 #### 🎲 Landlords: Board-Game Bingo
 
-A team race around a 40-space board of OSRS bosses, raids and minigames. Drops on the Bounty Board earn dice rolls, and each team's Captain rolls on the site to move its token. Land on an open space and complete its claim task to own it, upgrade it with more drops, and charge rent to every team that lands there. Shark Cards, jail and the Grand Exchange pile keep it swingy. The team with the highest net worth when the event ends wins.
-
-The dice are rolled by the event sheet, so nobody can reroll, and rent, cards and standings work themselves out live.
+A team bingo based on 40-tile Monopoly.
 
 <table>
 <tr>
@@ -181,7 +182,7 @@ The dice are rolled by the event sheet, so nobody can reroll, and rent, cards an
 </tr>
 </table>
 
-[Live site](https://astroferrous.github.io/LoanSharks-Landlords/) · [Bounty Board](https://astroferrous.github.io/LoanSharks-Landlords/#bounties) · [Ledger](https://astroferrous.github.io/LoanSharks-Landlords/#ledger) · [Rules](https://astroferrous.github.io/LoanSharks-Landlords/#rules) · [Repo](https://github.com/astroferrous/LoanSharks-Landlords)
+[Live site](https://astroferrous.github.io/LoanSharks-Landlords/) · [Repo](https://github.com/astroferrous/LoanSharks-Landlords)
 
 ---
 

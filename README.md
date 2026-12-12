@@ -23,7 +23,9 @@ My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill b
 
 Event websites I designed and built for the LoanSharks OSRS clan:
 
-#### 🎄 Coxmas 2026: Chambers of Xeric Solo-Board Bingo
+<a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="100%"></a>
+
+**Coxmas 2026 · Chambers of Xeric solo-board bingo**
 
 A per-player bingo for CoX with an advent calendar and a live leaderboard.
 
@@ -60,7 +62,9 @@ A per-player bingo for CoX with an advent calendar and a live leaderboard.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
 
-#### 🩸 Escape the Theatre: Theatre of Blood Haunted House Escape Room Solo-Board Bingo
+<a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/"><img src="banner-tob.png" alt="Escape the Theatre" width="100%"></a>
+
+**Theatre of Blood haunted house escape room · solo-board bingo**
 
 A per-player ToB escape-room event.
 
@@ -91,7 +95,9 @@ A per-player ToB escape-room event.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
 
-#### ☠️ Pirate Hunt: Battleship Bingo
+<a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="100%"></a>
+
+**Battleship bingo · team event**
 
 A team battleship race.
 
@@ -122,7 +128,9 @@ A team battleship race.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
-#### 🃏 Card Sharks: Poker Bingo
+<a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/"><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="100%"></a>
+
+**Poker bingo · team event**
 
 A team bingo where the board is a deck of cards and the best hands win.
 
@@ -153,7 +161,9 @@ A team bingo where the board is a deck of cards and the best hands win.
 
 [Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
 
-#### 🎲 Landlords: Board-Game Bingo
+<a href="https://astroferrous.github.io/LoanSharks-Landlords/"><img src="banner-landlords.png" alt="LoanSharks Landlords" width="100%"></a>
+
+**Board-game bingo · team event**
 
 A team bingo based on 40-tile Monopoly.
 
@@ -169,7 +179,7 @@ A team bingo based on 40-tile Monopoly.
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Landlords/#dice">
-    <img src="landlords-dice.png" alt="The Dice Table: a Captain's roll of 4 and 3 lands on The Gauntlet, with its claim task and the team's latest rolls">
+    <img src="landlords-dice.png" alt="The Dice Table: a Captain's roll of 6 and 5 lands on Chambers of Xeric and pays 8 rent to its owner, with the team's latest rolls">
   </a>
   <br><sub><b>Dice Table</b>: Captains sign in with a passphrase and roll</sub>
 </td>

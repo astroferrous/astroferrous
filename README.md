@@ -84,7 +84,7 @@ A per-player ToB escape-room event.
   <a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/progress.html">
     <img src="tob-bosses.png" alt="A player's rooms: Sotetseg defeated in the Candy Vault, and Verzik's health bar half drained in the Throne Room">
   </a>
-  <br><sub><b>Boss bars</b>: tiles in quest colours, bosses drained by progress</sub>
+  <br><sub><b>Boss bars</b>: tiles in quest colors, bosses drained by progress</sub>
 </td>
 </tr>
 </table>

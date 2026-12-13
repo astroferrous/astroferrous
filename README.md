@@ -23,9 +23,10 @@
 
 ### 🦈 LoanSharks community events
 
-Event websites I designed and built for the LoanSharks OSRS clan:
+Event websites I designed and built for the LoanSharks OSRS clan. Click a banner to see screenshots and links:
 
-<a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="100%"></a>
+<details>
+<summary><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></summary>
 
 <table>
 <tr>
@@ -60,7 +61,10 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 [Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
 
-<a href="https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/"><img src="banner-tob.png" alt="Escape the Theatre" width="100%"></a>
+</details>
+
+<details>
+<summary><img src="banner-tob.png" alt="Escape the Theatre" width="96%"></summary>
 
 <table>
 <tr>
@@ -89,7 +93,10 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 [Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
 
-<a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="100%"></a>
+</details>
+
+<details>
+<summary><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="96%"></summary>
 
 <table>
 <tr>
@@ -118,7 +125,10 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 [Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
-<a href="https://astroferrous.github.io/LoanSharks-Card-Sharks/"><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="100%"></a>
+</details>
+
+<details>
+<summary><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="96%"></summary>
 
 <table>
 <tr>
@@ -147,7 +157,10 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 [Live site](https://astroferrous.github.io/LoanSharks-Card-Sharks/) · [Repo](https://github.com/astroferrous/LoanSharks-Card-Sharks)
 
-<a href="https://astroferrous.github.io/LoanSharks-Landlords/"><img src="banner-landlords.png" alt="LoanSharks Landlords" width="100%"></a>
+</details>
+
+<details>
+<summary><img src="banner-landlords.png" alt="LoanSharks Landlords" width="96%"></summary>
 
 <table>
 <tr>
@@ -176,7 +189,10 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 [Live site](https://astroferrous.github.io/LoanSharks-Landlords/) · [Repo](https://github.com/astroferrous/LoanSharks-Landlords)
 
-<a href="https://astroferrous.github.io/LoanSharks-Space-Race/"><img src="banner-space.png" alt="LoanSharks Space Race" width="100%"></a>
+</details>
+
+<details>
+<summary><img src="banner-space.png" alt="LoanSharks Space Race" width="96%"></summary>
 
 <table>
 <tr>
@@ -204,6 +220,8 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 </table>
 
 [Live site](https://astroferrous.github.io/LoanSharks-Space-Race/) · [Repo](https://github.com/astroferrous/LoanSharks-Space-Race)
+
+</details>
 
 ---
 

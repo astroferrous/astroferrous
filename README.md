@@ -26,7 +26,7 @@
 Event websites I designed and built for the LoanSharks OSRS clan. Click a banner to see screenshots and links:
 
 <details>
-<summary><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></summary>
+<summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 </details>
 
 <details>
-<summary><img src="banner-tob.png" alt="Escape the Theatre" width="96%"></summary>
+<summary><a name="tob"><img src="banner-tob.png" alt="Escape the Theatre" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -96,7 +96,7 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 </details>
 
 <details>
-<summary><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="96%"></summary>
+<summary><a name="pirate"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -128,7 +128,7 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 </details>
 
 <details>
-<summary><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="96%"></summary>
+<summary><a name="cards"><img src="banner-cards.png" alt="LoanSharks Card Sharks" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -160,7 +160,7 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 </details>
 
 <details>
-<summary><img src="banner-landlords.png" alt="LoanSharks Landlords" width="96%"></summary>
+<summary><a name="landlords"><img src="banner-landlords.png" alt="LoanSharks Landlords" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -192,7 +192,7 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 </details>
 
 <details>
-<summary><img src="banner-space.png" alt="LoanSharks Space Race" width="96%"></summary>
+<summary><a name="space"><img src="banner-space.png" alt="LoanSharks Space Race" width="96%"></a></summary>
 
 <table>
 <tr>

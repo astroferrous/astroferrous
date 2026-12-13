@@ -176,6 +176,21 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 ---
 
+### 🤖 LoanSharks Submissions bot
+
+A Discord bot that takes the busywork out of team events like Pirate Hunt and Landlords.
+
+| For players | For hosts |
+|---|---|
+| Type `/submit`, pick the bounty from a searchable list, attach the screenshot and send | Each submission lands in a private review channel with the screenshot, team, reward and claims so far |
+| A receipt in the channel turns to ✅ or ❌, with the reason, once a host has checked it | **Approve** adds the claim to the event sheet, so the website updates by itself; **Reject** asks for a reason |
+
+It turns away a submission before it reaches a host when the player has no team role, the bounty isn't on the board, or the team has hit its limit. Every submission is logged on the sheet. It runs free on a Cloudflare Worker and talks to the event's Google Sheet through Apps Script.
+
+[Repo](https://github.com/astroferrous/LoanSharks-Discord-Bot)
+
+---
+
 ### 🔌 Official RuneLite plugins
 
 | Plugin | What it does |
@@ -185,4 +200,4 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 ---
 
-<sub>Built with HTML, CSS and JavaScript · three.js · Google Sheets · Wise Old Man and RuneProfile APIs · GitHub Pages</sub>
+<sub>Built with HTML, CSS and JavaScript · three.js · Google Sheets · Discord · Cloudflare Workers · Wise Old Man and RuneProfile APIs · GitHub Pages</sub>

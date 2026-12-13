@@ -180,7 +180,7 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 
 ### 🤖 LoanSharks Submissions bot
 
-A Discord bot that takes the busywork out of team events like Pirate Hunt and Landlords.
+A Discord bot that takes the busywork out of team events like Pirate Hunt and Landlords by automatically updating event leaderboards and downstream effects when contestants submit proof for a tile.
 
 <table>
 <tr>

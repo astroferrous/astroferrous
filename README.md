@@ -15,6 +15,8 @@ I use harness engineering to build creative analytics and community events, all 
 
 My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill boss X times" or "get drop Y". The same tiles can power a themed board instead: a haunted house, a battleship hunt, a poker table or a board game.
 
+I've created a Discord bot to aid with event submissions since completing tiles in themed events has downstream effects on the associated website. This eases the workload of event hosting to keep updates live.
+
 </td>
 </tr>
 </table>

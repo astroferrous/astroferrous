@@ -182,7 +182,7 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 <tr>
 <td colspan="2" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Space-Race/">
-    <img src="space-launch.png" alt="The launch site: four teams' rockets on their pads at different stages, from a blueprint outline to fully built and fuelled, with one rocket lifting off toward the Moon">
+    <img src="space-launch.png" alt="The launch site: four teams' rockets on their pads at different stages, from a blueprint outline to fully built and fueled, with one rocket lifting off toward the Moon">
   </a>
   <br><sub><b>Launch Pad</b>: points build each rocket piece by piece, then fuel it for launch</sub>
 </td>
@@ -190,7 +190,7 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Space-Race/">
-    <img src="space-control.png" alt="Mission Control cards: a launched team at 200 of 200 points and a fuelling team at 159, with their rocket pieces, fuel gauges and points bars">
+    <img src="space-control.png" alt="Mission Control cards: a launched team at 200 of 200 points and a fueling team at 159, with their rocket pieces, fuel gauges and points bars">
   </a>
   <br><sub><b>Mission Control</b>: every team's pieces, fuel and points</sub>
 </td>

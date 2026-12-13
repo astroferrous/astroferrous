@@ -13,7 +13,7 @@
 </td>
 <td width="50%" valign="top">
 
-🕹️ My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill boss X times" or "get drop Y". The same tiles can power a themed board instead: a haunted house, a battleship hunt, a poker table or a board game.
+🕹️ My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill boss X times" or "get drop Y". The same tiles can power a themed board instead: a haunted house, a battleship hunt, a poker table, a board game or a race to the Moon.
 
 🤖 I've created a Discord bot to aid with event submissions since completing tiles in themed events has downstream effects on the associated website. This eases the workload of event hosting to keep updates live.
 
@@ -175,6 +175,35 @@ Event websites I designed and built for the LoanSharks OSRS clan:
 </table>
 
 [Live site](https://astroferrous.github.io/LoanSharks-Landlords/) · [Repo](https://github.com/astroferrous/LoanSharks-Landlords)
+
+<a href="https://astroferrous.github.io/LoanSharks-Space-Race/"><img src="banner-space.png" alt="LoanSharks Space Race" width="100%"></a>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Space-Race/">
+    <img src="space-launch.png" alt="The launch site: four teams' rockets on their pads at different stages, from a blueprint outline to fully built and fuelled, with one rocket lifting off toward the Moon">
+  </a>
+  <br><sub><b>Launch Pad</b>: points build each rocket piece by piece, then fuel it for launch</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Space-Race/">
+    <img src="space-control.png" alt="Mission Control cards: a launched team at 200 of 200 points and a fuelling team at 159, with their rocket pieces, fuel gauges and points bars">
+  </a>
+  <br><sub><b>Mission Control</b>: every team's pieces, fuel and points</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Space-Race/#board">
+    <img src="space-board.png" alt="The Mission Board: Moonshot tier tiles such as Raids Tile 4 worth 25 points, with a square per team showing who has done each tile">
+  </a>
+  <br><sub><b>Mission Board</b>: harder tiles are worth more points</sub>
+</td>
+</tr>
+</table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Space-Race/) · [Repo](https://github.com/astroferrous/LoanSharks-Space-Race)
 
 ---
 

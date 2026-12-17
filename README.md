@@ -223,8 +223,6 @@ Event websites I designed and built for OSRS clans. Click a banner to see screen
 
 </details>
 
-A raid PB catalog for the SoulBane OSRS clan, with its own Discord bot. Players submit a time and screenshot with `/pb`, mods approve or reject it, and approved times update the website by themselves.
-
 <details>
 <summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane Personal Bests" width="96%"></a></summary>
 

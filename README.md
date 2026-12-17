@@ -23,7 +23,7 @@
 
 ### OSRS community events and tools
 
-Event websites I designed and built for OSRS clans. Click a banner to see screenshots and links:
+Event websites and tools I designed and built for OSRS clans. Click a banner to see screenshots and links:
 
 <details>
 <summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>

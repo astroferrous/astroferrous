@@ -21,9 +21,9 @@
 </tr>
 </table>
 
-### 🦈 LoanSharks community events
+### OSRS community events and tools
 
-Event websites I designed and built for the LoanSharks OSRS clan. Click a banner to see screenshots and links:
+Event websites I designed and built for OSRS clans. Click a banner to see screenshots and links:
 
 <details>
 <summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>
@@ -223,36 +223,6 @@ Event websites I designed and built for the LoanSharks OSRS clan. Click a banner
 
 </details>
 
----
-
-### 🤖 LoanSharks Submissions bot
-
-A Discord bot that takes the busywork out of team events like Pirate Hunt and Landlords by automatically updating event leaderboards and downstream effects when contestants submit proof for a tile.
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-  <img src="bot-receipt.png" alt="The bot's receipt in Discord: a player submitted Raids Tile 4 for their team, with the screenshot, waiting for a host to check it">
-  <br><sub><b>Receipt</b>: the player's submission, waiting for a host</sub>
-</td>
-<td width="50%" align="center" valign="top">
-  <img src="bot-review.png" alt="The host review card: the screenshot with the bounty, team, player, reward, team claims so far, and Approve and Reject buttons">
-  <br><sub><b>Review card</b>: hosts approve or reject in one click</sub>
-</td>
-</tr>
-</table>
-
-| For players | For hosts |
-|---|---|
-| Type `/submit`, pick the bounty from a searchable list, attach the screenshot and send | Each submission lands in a private review channel with the screenshot, team, reward and claims so far |
-| A receipt in the channel turns to ✅ or ❌, with the reason, once a host has checked it | **Approve** adds the claim to the event sheet, so the website updates by itself; **Reject** asks for a reason |
-
-[Repo](https://github.com/astroferrous/LoanSharks-Discord-Bot)
-
----
-
-### 🏆 SoulBane Personal Bests
-
 A raid PB catalog for the SoulBane OSRS clan, with its own Discord bot. Players submit a time and screenshot with `/pb`, mods approve or reject it, and approved times update the website by themselves.
 
 <details>
@@ -285,6 +255,32 @@ A raid PB catalog for the SoulBane OSRS clan, with its own Discord bot. Players 
 [Live site](https://astroferrous.github.io/SoulBane-Personal-Bests/) · [Repo](https://github.com/astroferrous/SoulBane-Personal-Bests)
 
 </details>
+
+---
+
+### 🤖 LoanSharks Submissions bot
+
+A Discord bot that takes the busywork out of team events like Pirate Hunt and Landlords by automatically updating event leaderboards and downstream effects when contestants submit proof for a tile.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+  <img src="bot-receipt.png" alt="The bot's receipt in Discord: a player submitted Raids Tile 4 for their team, with the screenshot, waiting for a host to check it">
+  <br><sub><b>Receipt</b>: the player's submission, waiting for a host</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <img src="bot-review.png" alt="The host review card: the screenshot with the bounty, team, player, reward, team claims so far, and Approve and Reject buttons">
+  <br><sub><b>Review card</b>: hosts approve or reject in one click</sub>
+</td>
+</tr>
+</table>
+
+| For players | For hosts |
+|---|---|
+| Type `/submit`, pick the bounty from a searchable list, attach the screenshot and send | Each submission lands in a private review channel with the screenshot, team, reward and claims so far |
+| A receipt in the channel turns to ✅ or ❌, with the reason, once a host has checked it | **Approve** adds the claim to the event sheet, so the website updates by itself; **Reject** asks for a reason |
+
+[Repo](https://github.com/astroferrous/LoanSharks-Discord-Bot)
 
 ---
 

@@ -6,7 +6,7 @@
 
 🚀 I'm **Astro**, a former NASA astrophysicist turned data analytics software developer who likes to click pixels in OSRS.
 
-⌨️ I use harness engineering to build creative analytics and community events, all of them open source.
+⌨️ I use harness engineering to build creative analytics, community events, and tools. Everything is open source.
 
 📬 **Want a custom event for your group?** Reach out and I'll plan it, host it, or both.
 
@@ -15,7 +15,7 @@
 
 🕹️ My goal is simple: OSRS bingo doesn't have to be a plain square board of "kill boss X times" or "get drop Y". The same tiles can power a themed board instead: a haunted house, a battleship hunt, a poker table, a board game or a race to the Moon.
 
-🤖 I've created a Discord bot to aid with event submissions since completing tiles in themed events has downstream effects on the associated website. This eases the workload of event hosting to keep updates live.
+🤖 I've created Discord bots to aid with event submissions since completing tiles in themed events has downstream effects on the associated website. This eases the workload of event hosting to keep updates live.
 
 </td>
 </tr>

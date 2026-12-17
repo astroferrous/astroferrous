@@ -251,6 +251,43 @@ A Discord bot that takes the busywork out of team events like Pirate Hunt and La
 
 ---
 
+### 🏆 SoulBane Personal Bests
+
+A raid PB catalog for the SoulBane OSRS clan, with its own Discord bot. Players submit a time and screenshot with `/pb`, mods approve or reject it, and approved times update the website by themselves.
+
+<details>
+<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane Personal Bests" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/">
+    <img src="soulbane-hall.png" alt="Hall of Fame: four torch-lit alcoves, one per raid, each with its raid's best item on a plinth and a gold plaque with the clan's fastest time and the team that set it">
+  </a>
+  <br><sub><b>Hall of Fame</b>: the clan's fastest time in each raid, plus records for every mode and team size</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#raids/tob/normal">
+    <img src="soulbane-raids.png" alt="Raids page for Theatre of Blood: a leaderboard for each team size, with teammates who share a time grouped into one ranked entry">
+  </a>
+  <br><sub><b>Raids</b>: ranked times by raid, mode and team size, with teammates grouped together</sub>
+</td>
+</tr>
+</table>
+
+| For players | For mods |
+|---|---|
+| Type `/pb`, pick the raid, and add the team size, time and screenshot | Each PB lands in a private review channel with the player's current PB and the clan record |
+| The bot pings you with the result, and the reason if it was rejected | **Approve** puts the time on the website; **Reject** asks for a reason |
+
+[Live site](https://astroferrous.github.io/SoulBane-Personal-Bests/) · [Repo](https://github.com/astroferrous/SoulBane-Personal-Bests)
+
+</details>
+
+---
+
 ### 🔌 Official RuneLite plugins
 
 | Plugin | What it does |

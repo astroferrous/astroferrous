@@ -224,7 +224,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </details>
 
 <details>
-<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane Personal Bests: raid, boss and wave leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
+<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane PB Leaderboard: raid, boss and wave leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -246,9 +246,9 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
-    <img src="soulbane-bosses.png" alt="Bosses page, laid out like the in-game Collection Log: all 22 bosses in a list with their clan records, and Zulrah open beside it with the record holder and seven ranked times">
+    <img src="soulbane-bosses.png" alt="Bosses page, laid out like the in-game Collection Log: all 22 bosses in a list with their clan records, and Zulrah open beside it with its in-game model, the record holder and seven ranked times">
   </a>
-  <br><sub><b>Bosses</b>: an in-game style log of 22 bosses, with Awakened modes and Doom's deepest delve</sub>
+  <br><sub><b>Bosses</b>: an in-game style log of 22 bosses with their animated models, Awakened modes and Doom's deepest delve</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#waves">

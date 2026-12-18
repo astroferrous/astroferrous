@@ -224,7 +224,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </details>
 
 <details>
-<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane Personal Bests" width="96%"></a></summary>
+<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane Personal Bests: raid, boss and wave leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -238,7 +238,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td colspan="2" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#raids">
-    <img src="soulbane-raids.png" alt="Raid records: four torch-lit alcoves, one per raid, each with a raid weapon on a plinth and a gold plaque with the clan's fastest time and the team that set it">
+    <img src="soulbane-raids.png" alt="Raid records: four torch-lit alcoves, one per raid, holding the twisted bow, Scythe of Vitur, Tumeken's shadow and Obligator, each above a gold plaque with the clan's fastest time and the team that set it">
   </a>
   <br><sub><b>Raids</b>: the clan's fastest times, then rankings by raid, mode and team size, with teammates grouped together</sub>
 </td>

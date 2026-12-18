@@ -224,7 +224,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </details>
 
 <details>
-<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane PB Leaderboard: raid, boss and wave leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
+<summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane PB Leaderboard: raid, wave and boss leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
 
 <table>
 <tr>
@@ -245,23 +245,23 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
-    <img src="soulbane-bosses.png" alt="Bosses page, laid out like the in-game Collection Log: all 22 bosses in a list with their clan records, and Zulrah open beside it with its in-game model, the record holder and seven ranked times">
-  </a>
-  <br><sub><b>Bosses</b>: an in-game style log of 22 bosses with their animated models, Awakened modes and Doom's deepest delve</sub>
-</td>
-<td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#waves">
     <img src="soulbane-waves.png" alt="Waves page: Dizana's quiver and the infernal cape on plinths above the ranked Fortis Colosseum and Inferno times">
   </a>
   <br><sub><b>Waves</b>: the Colosseum, the Inferno and the Fight Cave</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
+    <img src="soulbane-bosses.png" alt="Bosses page, laid out like the in-game Collection Log: all 22 bosses in a list with their clan records, and Zulrah open beside it with its in-game model, the record holder and seven ranked times">
+  </a>
+  <br><sub><b>Bosses</b>: an in-game style log of 22 bosses with their animated models, Awakened modes and Doom's deepest delve</sub>
 </td>
 </tr>
 </table>
 
 | For players | For mods |
 |---|---|
-| Type `/pb raid`, `/pb boss` or `/pb waves`, pick which one, and add the time and screenshot | Each PB lands in a private review channel with the player's current PB and the clan record |
+| Type `/pb raid`, `/pb waves` or `/pb boss`, pick which one, and add the time and screenshot | Each PB lands in a private review channel with the player's current PB and the clan record |
 | The bot pings you with the result, and the reason if it was rejected | **Approve** puts the time on the website; **Reject** asks for a reason |
 
 [Live site](https://astroferrous.github.io/SoulBane-Personal-Bests/) · [Repo](https://github.com/astroferrous/SoulBane-Personal-Bests)

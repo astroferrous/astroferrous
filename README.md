@@ -230,24 +230,38 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td colspan="2" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/">
-    <img src="soulbane-hall.png" alt="Hall of Fame: four torch-lit alcoves, one per raid, each with its raid's best item on a plinth and a gold plaque with the clan's fastest time and the team that set it">
+    <img src="soulbane-hall.png" alt="Hall of Fame: a moonlit pixel-art graveyard with drifting souls behind a podium of three players, with gold, silver and bronze cups and how many leaderboards each player is on">
   </a>
-  <br><sub><b>Hall of Fame</b>: the clan's fastest time in each raid, plus records for every mode and team size</sub>
+  <br><sub><b>Hall of Fame</b>: a podium of the players on the most leaderboards</sub>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
-  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#raids/tob/normal">
-    <img src="soulbane-raids.png" alt="Raids page for Theatre of Blood: a leaderboard for each team size, with teammates who share a time grouped into one ranked entry">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#raids">
+    <img src="soulbane-raids.png" alt="Raid records: four torch-lit alcoves, one per raid, each with a raid weapon on a plinth and a gold plaque with the clan's fastest time and the team that set it">
   </a>
-  <br><sub><b>Raids</b>: ranked times by raid, mode and team size, with teammates grouped together</sub>
+  <br><sub><b>Raids</b>: the clan's fastest times, then rankings by raid, mode and team size, with teammates grouped together</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
+    <img src="soulbane-bosses.png" alt="Bosses page: ranked times for Alchemical Hydra, Amoxliatl, Araxxor and Duke Sucellus, with a separate Awakened ranking for Duke">
+  </a>
+  <br><sub><b>Bosses</b>: 17 bosses, with Awakened modes and Doom's deepest delve</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#waves">
+    <img src="soulbane-waves.png" alt="Waves page: Dizana's quiver and the infernal cape on plinths above the ranked Fortis Colosseum and Inferno times">
+  </a>
+  <br><sub><b>Waves</b>: the Colosseum, the Inferno and the Fight Cave</sub>
 </td>
 </tr>
 </table>
 
 | For players | For mods |
 |---|---|
-| Type `/pb`, pick the raid, and add the team size, time and screenshot | Each PB lands in a private review channel with the player's current PB and the clan record |
+| Type `/pb raid`, `/pb boss` or `/pb waves`, pick which one, and add the time and screenshot | Each PB lands in a private review channel with the player's current PB and the clan record |
 | The bot pings you with the result, and the reason if it was rejected | **Approve** puts the time on the website; **Reject** asks for a reason |
 
 [Live site](https://astroferrous.github.io/SoulBane-Personal-Bests/) · [Repo](https://github.com/astroferrous/SoulBane-Personal-Bests)

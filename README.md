@@ -248,7 +248,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
     <img src="soulbane-bosses.png" alt="Bosses page: ranked times for Alchemical Hydra, Amoxliatl, Araxxor and Duke Sucellus, with a separate Awakened ranking for Duke">
   </a>
-  <br><sub><b>Bosses</b>: 17 bosses, with Awakened modes and Doom's deepest delve</sub>
+  <br><sub><b>Bosses</b>: 22 bosses, with Awakened modes and Doom's deepest delve</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#waves">

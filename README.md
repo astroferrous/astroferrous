@@ -246,9 +246,9 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#bosses">
-    <img src="soulbane-bosses.png" alt="Bosses page: ranked times for Alchemical Hydra, Amoxliatl, Araxxor and Duke Sucellus, with a separate Awakened ranking for Duke">
+    <img src="soulbane-bosses.png" alt="Bosses page, laid out like the in-game Collection Log: all 22 bosses in a list with their clan records, and Zulrah open beside it with the record holder and seven ranked times">
   </a>
-  <br><sub><b>Bosses</b>: 22 bosses, with Awakened modes and Doom's deepest delve</sub>
+  <br><sub><b>Bosses</b>: an in-game style log of 22 bosses, with Awakened modes and Doom's deepest delve</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/SoulBane-Personal-Bests/#waves">

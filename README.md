@@ -261,17 +261,17 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td colspan="2" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, as the team on the clock changes and the player pool shrinks">
+    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, with each player's CA tier and EHB, and team totals for EHB, Slayer and raid KC">
   </a>
-  <br><sub><b>Live draft</b>: everyone watches the picks land, and the page refreshes by itself</sub>
+  <br><sub><b>Live draft</b>: everyone watches the picks land, with each team's EHB, Slayer and raid totals</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-editor.png" alt="The host's view: Undo, pick order, Teams and Reset buttons, with a Move menu on every drafted player">
+    <img src="draft-editor.png" alt="The host's view: Undo, pick order, Teams, Update stats and Reset buttons, the pool sorted by EHB, and a Move menu on every drafted player">
   </a>
-  <br><sub><b>Host controls</b>: sign in with a passphrase to pick, move and undo</sub>
+  <br><sub><b>Host controls</b>: sort the pool by any stat, then pick, move and undo</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
@@ -285,6 +285,7 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 | For viewers | For the host |
 |---|---|
 | See who's on the clock, the teams up next, the player pool and every team, live | The player pool comes from a Google Sheet, and every pick is saved back to it |
+| Every player's CA tier, EHB, Slayer level and CoX, CM, ToB, HMT, ToA and TFA KC | Stats come from Wise Old Man for everyone on the sheet, in the clan chat or not |
 | New picks flash in the team's color | Choose snake, round robin or free pick, and undo any change, even a reset |
 
 [Live site](https://astroferrous.github.io/OSRS-Team-Draft/) · [Repo](https://github.com/astroferrous/OSRS-Team-Draft)

@@ -254,6 +254,43 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 
 </details>
 
+<details>
+<summary><a name="draft"><img src="banner-draft.png" alt="LoanSharks Team Draft" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, as the team on the clock changes and the player pool shrinks">
+  </a>
+  <br><sub><b>Live draft</b>: everyone watches the picks land, and the page refreshes by itself</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-editor.png" alt="The host's view: Undo, pick order, Teams and Reset buttons, with a Move menu on every drafted player">
+  </a>
+  <br><sub><b>Host controls</b>: sign in with a passphrase to pick, move and undo</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-teams.png" alt="Team setup: the number of teams, and a color, name and captain for each">
+  </a>
+  <br><sub><b>Team setup</b>: 2 to 12 teams, each with a color and a captain</sub>
+</td>
+</tr>
+</table>
+
+| For viewers | For the host |
+|---|---|
+| See who's on the clock, the teams up next, the player pool and every team, live | The player pool comes from a Google Sheet, and every pick is saved back to it |
+| New picks flash in the team's color | Choose snake, round robin or free pick, and undo any change, even a reset |
+
+[Live site](https://astroferrous.github.io/OSRS-Team-Draft/) · [Repo](https://github.com/astroferrous/OSRS-Team-Draft)
+
+</details>
+
 ---
 
 ### 🤖 LoanSharks Submissions bot

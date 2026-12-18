@@ -261,17 +261,17 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 <tr>
 <td colspan="2" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, with each player's CA tier and EHB, and team totals for EHB, Slayer and raid KC">
+    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, with each player's CA tier, EHB, combat level, raid KC, Slayer and clues, and team totals including GMs">
   </a>
-  <br><sub><b>Live draft</b>: everyone watches the picks land, with each team's EHB, Slayer and raid totals</sub>
+  <br><sub><b>Live draft</b>: everyone watches the picks land, with each team's EHB, combat, raid, Slayer and clue totals</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-editor.png" alt="The host's view: Undo, pick order, Teams, Update stats and Reset buttons, the pool sorted by EHB, and a Move menu on every drafted player">
+    <img src="draft-editor.png" alt="The admin's view: Undo, pick order, Teams, Update stats, Reset and a sound button, a selected player with a Draft button, the pool sorted by EHB, and a Move menu on every drafted player">
   </a>
-  <br><sub><b>Host controls</b>: sort the pool by any stat, then pick, move and undo</sub>
+  <br><sub><b>Admin controls</b>: select a player, then Draft; captains draft for their own team on their turn</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/OSRS-Team-Draft/">

@@ -109,10 +109,10 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/">
-    <img src="pirate-hunt-chart.gif" alt="One fleet's pirate chart filling shot by shot as pirate ships sink">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html">
+    <img src="pirate-hunt-bounties.png" alt="Pirate Hunt Bounty Board: each fleet's ammo and claimed bounties, above a list of raid bounties with their ammo rewards and how many times each fleet has claimed them">
   </a>
-  <br><sub><b>Pirate chart</b>: every shot lands live, and sunk ships are revealed</sub>
+  <br><sub><b>Bounty Board</b>: what to hunt, the ammo it pays, and what each fleet has claimed</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html">

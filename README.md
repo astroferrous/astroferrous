@@ -6,7 +6,7 @@
 
 🚀 I'm **Astro**, a former NASA astrophysicist turned data analytics software developer who likes to click pixels in OSRS.
 
-⌨️ I use harness engineering to build creative analytics, community events, and tools. Everything is open source.
+⌨️ I use harness engineering to build creative analytics, community events, and tools. Everything is open source: bingo template sites, bingo draft system, and Discord bots.
 
 📬 **Want a custom event for your group?** Reach out and I'll plan it, host it, or both.
 

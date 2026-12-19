@@ -224,6 +224,40 @@ Event websites and tools I designed and built for OSRS clans. Click a banner to 
 </details>
 
 <details>
+<summary><a name="conquest"><img src="banner-conquest.png" alt="Gielinor Conquest: win drops, take regions, hold the map" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/">
+    <img src="conquest-map.png" alt="Gielinor Conquest war map: the OSRS world map split into ten regions and four raids, each colored by the team holding it, beside a leaderboard of regions held, the closest fights and the latest drops">
+  </a>
+  <br><sub><b>War map</b>: teams take regions and raids with the GP from their unique drops</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/#asgarnia/bosses/nex">
+    <img src="conquest-bosses.gif" alt="Boss log: tabs for every region and raid, Asgarnia's 16 bosses in a list, and Nex open with the animated in-game model, each drop's GE price and how many each team has">
+  </a>
+  <br><sub><b>Boss log</b>: 67 bosses with their in-game models, GE prices and each team's drops</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/#rules">
+    <img src="conquest-rules.png" alt="Gielinor Conquest rules in five short steps: kill bosses, take regions and raids, Karamja is for pets, steal from other teams, and hold the most to win">
+  </a>
+  <br><sub><b>Rules</b>: the whole game in five short steps</sub>
+</td>
+</tr>
+</table>
+
+A clickable concept with sample teams and drops.
+
+[Live site](https://astroferrous.github.io/Gielinor-Conquest/) · [Repo](https://github.com/astroferrous/Gielinor-Conquest)
+
+</details>
+
+<details>
 <summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane PB Leaderboard: raid, wave and boss leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
 
 <table>

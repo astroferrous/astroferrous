@@ -23,7 +23,44 @@
 
 ### OSRS community events and tools
 
-Event websites and tools I designed and built for OSRS clans. Click a banner to see screenshots and links:
+Clan and event websites and tools I designed and built for OSRS clans. Click a banner to see screenshots and links:
+
+<details>
+<summary><a name="clansite"><img src="banner-clansite.png" alt="LoanSharks Clan Site: leaderboards, PvM, CAs, Shark Score and events, updated hourly" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Clan-Site/">
+    <img src="clansite-home.png" alt="Clan site home page: this month's raids KC, EHB and XP gained, tiles for wave, boss and skilling boss KC, the latest drops and log slots, and the live Coxmas competition">
+  </a>
+  <br><sub><b>Home</b>: the clan's month at a glance, with the latest drops and live competitions</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Clan-Site/#boards/ehb/month">
+    <img src="clansite-leaderboards.png" alt="Leaderboards: efficient hours bossed this month, filtered by account type, with a member search and sortable columns">
+  </a>
+  <br><sub><b>Leaderboards</b>: any boss, raid, skill or clue, by month, year or all time, and by account type</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Clan-Site/#members">
+    <img src="clansite-player.png" alt="A member's page: hours bossed, raids, total XP, CA points, log slots, diaries and quests, an in-game style skills panel and their Shark Score">
+  </a>
+  <br><sub><b>Member pages</b>: skills, KC, CAs, Shark Score and recent drops for every member</sub>
+</td>
+</tr>
+</table>
+
+| For members | Behind the scenes |
+|---|---|
+| Raid, wave, boss, skilling boss and clue KC by month and year, plus CA tiers and a monthly Shark Score | A GitHub Action collects from Wise Old Man and RuneProfile every hour, at a gentle request rate |
+| Every drop and log slot opens its OSRS Wiki page; every table sorts and searches | Finished months are kept, so each is only fetched once, and the last good data always stays on the page |
+
+[Live site](https://astroferrous.github.io/LoanSharks-Clan-Site/) · [Repo](https://github.com/astroferrous/LoanSharks-Clan-Site)
+
+</details>
 
 <details>
 <summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>

@@ -63,40 +63,36 @@ Clan and event websites and tools I designed and built for OSRS clans. Click a b
 </details>
 
 <details>
-<summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>
+<summary><a name="conquest"><img src="banner-conquest.png" alt="Gielinor Conquest: win drops, take regions, hold the map" width="96%"></a></summary>
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/">
-    <img src="cox-board.gif" alt="Coxmas bingo board: a snowball fight with the Great Olm's head, then tiles flipping to show their rules">
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/">
+    <img src="conquest-map.png" alt="Gielinor Conquest war map: the OSRS world map split into ten regions and four raids, each colored by the team holding it, beside a leaderboard of regions held, the closest fights and the latest drops">
   </a>
-  <br><sub><b>Bingo board</b>: click a tile to flip it to its rules</sub>
-</td>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/progress.html">
-    <img src="cox-leaderboard.png" alt="Coxmas clan progress leaderboard with a mini bingo card for each player">
-  </a>
-  <br><sub><b>Live leaderboard</b>: every player's card, synced from the sheet</sub>
+  <br><sub><b>War map</b>: teams take regions and raids with the GP from their unique drops</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html">
-    <img src="podium.gif" alt="Coxmas bingo winners podium with spinning player models">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/#asgarnia/bosses/nex">
+    <img src="conquest-bosses.gif" alt="Boss log: tabs for every region and raid, Asgarnia's 16 bosses in a list, and Nex open with the animated in-game model, each drop's GE price and how many each team has">
   </a>
-  <br><sub><b>Bingo winners</b>: players' own RuneProfile models</sub>
+  <br><sub><b>Boss log</b>: 67 bosses with their in-game models, GE prices and each team's drops</sub>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html#kc">
-    <img src="podium-kc.gif" alt="Top 5 Chambers of Xeric KC podium with spinning player models">
+  <a href="https://astroferrous.github.io/Gielinor-Conquest/#rules">
+    <img src="conquest-rules.png" alt="Gielinor Conquest rules in five short steps: kill bosses, take regions and raids, Karamja is for pets, steal from other teams, and hold the most to win">
   </a>
-  <br><sub><b>Top 5 event KC</b>: standings from Wise Old Man</sub>
+  <br><sub><b>Rules</b>: the whole game in five short steps</sub>
 </td>
 </tr>
 </table>
 
-[Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
+A clickable concept with sample teams and drops.
+
+[Live site](https://astroferrous.github.io/Gielinor-Conquest/) · [Repo](https://github.com/astroferrous/Gielinor-Conquest)
 
 </details>
 
@@ -129,38 +125,6 @@ Clan and event websites and tools I designed and built for OSRS clans. Click a b
 </table>
 
 [Live site](https://astroferrous.github.io/LoanSharks-Escape-The-Theatre/) · [Repo](https://github.com/astroferrous/LoanSharks-Escape-The-Theatre)
-
-</details>
-
-<details>
-<summary><a name="pirate"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="96%"></a></summary>
-
-<table>
-<tr>
-<td colspan="2" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/">
-    <img src="pirate-hunt-race.gif" alt="Pirate Hunt Chart Room: three fleets' pirate charts fill with hits and misses as the standings change, until one fleet sinks its whole pirate fleet">
-  </a>
-  <br><sub><b>Chart Room</b>: three fleets race on their own pirate charts, with live standings</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html">
-    <img src="pirate-hunt-bounties.png" alt="Pirate Hunt Bounty Board: each fleet's ammo and claimed bounties, above a list of raid bounties with their ammo rewards and how many times each fleet has claimed them">
-  </a>
-  <br><sub><b>Bounty Board</b>: what to hunt, the ammo it pays, and what each fleet has claimed</sub>
-</td>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html">
-    <img src="pirate-hunt-rules.png" alt="Pirate Hunt rules page showing the hunt, the Admirals and the five pirate ships">
-  </a>
-  <br><sub><b>Hunter's Code</b>: the rules and the pirate fleet</sub>
-</td>
-</tr>
-</table>
-
-[Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
 
 </details>
 
@@ -229,6 +193,38 @@ Clan and event websites and tools I designed and built for OSRS clans. Click a b
 </details>
 
 <details>
+<summary><a name="pirate"><img src="banner-pirate.png" alt="LoanSharks Pirate Hunt" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/">
+    <img src="pirate-hunt-race.gif" alt="Pirate Hunt Chart Room: three fleets' pirate charts fill with hits and misses as the standings change, until one fleet sinks its whole pirate fleet">
+  </a>
+  <br><sub><b>Chart Room</b>: three fleets race on their own pirate charts, with live standings</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/bounties.html">
+    <img src="pirate-hunt-bounties.png" alt="Pirate Hunt Bounty Board: each fleet's ammo and claimed bounties, above a list of raid bounties with their ammo rewards and how many times each fleet has claimed them">
+  </a>
+  <br><sub><b>Bounty Board</b>: what to hunt, the ammo it pays, and what each fleet has claimed</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Pirate-Hunt/rules.html">
+    <img src="pirate-hunt-rules.png" alt="Pirate Hunt rules page showing the hunt, the Admirals and the five pirate ships">
+  </a>
+  <br><sub><b>Hunter's Code</b>: the rules and the pirate fleet</sub>
+</td>
+</tr>
+</table>
+
+[Live site](https://astroferrous.github.io/LoanSharks-Pirate-Hunt/) · [Repo](https://github.com/astroferrous/LoanSharks-Pirate-Hunt)
+
+</details>
+
+<details>
 <summary><a name="space"><img src="banner-space.png" alt="LoanSharks Space Race" width="96%"></a></summary>
 
 <table>
@@ -261,36 +257,78 @@ Clan and event websites and tools I designed and built for OSRS clans. Click a b
 </details>
 
 <details>
-<summary><a name="conquest"><img src="banner-conquest.png" alt="Gielinor Conquest: win drops, take regions, hold the map" width="96%"></a></summary>
+<summary><a name="cox"><img src="banner-cox.png" alt="LoanSharks Coxmas Bingo" width="96%"></a></summary>
 
 <table>
 <tr>
-<td colspan="2" align="center" valign="top">
-  <a href="https://astroferrous.github.io/Gielinor-Conquest/">
-    <img src="conquest-map.png" alt="Gielinor Conquest war map: the OSRS world map split into ten regions and four raids, each colored by the team holding it, beside a leaderboard of regions held, the closest fights and the latest drops">
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/">
+    <img src="cox-board.gif" alt="Coxmas bingo board: a snowball fight with the Great Olm's head, then tiles flipping to show their rules">
   </a>
-  <br><sub><b>War map</b>: teams take regions and raids with the GP from their unique drops</sub>
+  <br><sub><b>Bingo board</b>: click a tile to flip it to its rules</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/progress.html">
+    <img src="cox-leaderboard.png" alt="Coxmas clan progress leaderboard with a mini bingo card for each player">
+  </a>
+  <br><sub><b>Live leaderboard</b>: every player's card, synced from the sheet</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/Gielinor-Conquest/#asgarnia/bosses/nex">
-    <img src="conquest-bosses.gif" alt="Boss log: tabs for every region and raid, Asgarnia's 16 bosses in a list, and Nex open with the animated in-game model, each drop's GE price and how many each team has">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html">
+    <img src="podium.gif" alt="Coxmas bingo winners podium with spinning player models">
   </a>
-  <br><sub><b>Boss log</b>: 67 bosses with their in-game models, GE prices and each team's drops</sub>
+  <br><sub><b>Bingo winners</b>: players' own RuneProfile models</sub>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/Gielinor-Conquest/#rules">
-    <img src="conquest-rules.png" alt="Gielinor Conquest rules in five short steps: kill bosses, take regions and raids, Karamja is for pets, steal from other teams, and hold the most to win">
+  <a href="https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/podium.html#kc">
+    <img src="podium-kc.gif" alt="Top 5 Chambers of Xeric KC podium with spinning player models">
   </a>
-  <br><sub><b>Rules</b>: the whole game in five short steps</sub>
+  <br><sub><b>Top 5 event KC</b>: standings from Wise Old Man</sub>
 </td>
 </tr>
 </table>
 
-A clickable concept with sample teams and drops.
+[Live site](https://astroferrous.github.io/LoanSharks-Christmas-Cox-2026/) · [Repo](https://github.com/astroferrous/LoanSharks-Christmas-Cox-2026)
 
-[Live site](https://astroferrous.github.io/Gielinor-Conquest/) · [Repo](https://github.com/astroferrous/Gielinor-Conquest)
+</details>
+
+<details>
+<summary><a name="draft"><img src="banner-draft.png" alt="LoanSharks Team Draft" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, with each player's CA tier, EHB, combat level, raid KC, Slayer and clues, and team totals including GMs">
+  </a>
+  <br><sub><b>Live draft</b>: everyone watches the picks land, with each team's EHB, combat, raid, Slayer and clue totals</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-editor.png" alt="The admin's view: Undo, pick order, Teams, Update stats, Reset and a sound button, a selected player with a Draft button, the pool sorted by EHB, and a Move menu on every drafted player">
+  </a>
+  <br><sub><b>Admin controls</b>: select a player, then Draft; captains draft for their own team on their turn</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
+    <img src="draft-teams.png" alt="Team setup: the number of teams, and a color, name and captain for each">
+  </a>
+  <br><sub><b>Team setup</b>: 2 to 12 teams, each with a color and a captain</sub>
+</td>
+</tr>
+</table>
+
+| For viewers | For the host |
+|---|---|
+| See who's on the clock, the teams up next, the player pool and every team, live | The player pool comes from a Google Sheet, and every pick is saved back to it |
+| Every player's CA tier, EHB, Slayer level and CoX, CM, ToB, HMT, ToA and TFA KC | Stats come from Wise Old Man for everyone on the sheet, in the clan chat or not |
+| New picks flash in the team's color | Choose snake, round robin or free pick, and undo any change, even a reset |
+
+[Live site](https://astroferrous.github.io/OSRS-Team-Draft/) · [Repo](https://github.com/astroferrous/OSRS-Team-Draft)
 
 </details>
 
@@ -336,44 +374,6 @@ A clickable concept with sample teams and drops.
 | The bot pings you with the result, and the reason if it was rejected | **Approve** puts the time on the website; **Reject** asks for a reason |
 
 [Live site](https://astroferrous.github.io/SoulBane-Personal-Bests/) · [Repo](https://github.com/astroferrous/SoulBane-Personal-Bests)
-
-</details>
-
-<details>
-<summary><a name="draft"><img src="banner-draft.png" alt="LoanSharks Team Draft" width="96%"></a></summary>
-
-<table>
-<tr>
-<td colspan="2" align="center" valign="top">
-  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-board.gif" alt="Team Draft board: a snake draft fills four teams pick by pick, with each player's CA tier, EHB, combat level, raid KC, Slayer and clues, and team totals including GMs">
-  </a>
-  <br><sub><b>Live draft</b>: everyone watches the picks land, with each team's EHB, combat, raid, Slayer and clue totals</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-editor.png" alt="The admin's view: Undo, pick order, Teams, Update stats, Reset and a sound button, a selected player with a Draft button, the pool sorted by EHB, and a Move menu on every drafted player">
-  </a>
-  <br><sub><b>Admin controls</b>: select a player, then Draft; captains draft for their own team on their turn</sub>
-</td>
-<td width="50%" align="center" valign="top">
-  <a href="https://astroferrous.github.io/OSRS-Team-Draft/">
-    <img src="draft-teams.png" alt="Team setup: the number of teams, and a color, name and captain for each">
-  </a>
-  <br><sub><b>Team setup</b>: 2 to 12 teams, each with a color and a captain</sub>
-</td>
-</tr>
-</table>
-
-| For viewers | For the host |
-|---|---|
-| See who's on the clock, the teams up next, the player pool and every team, live | The player pool comes from a Google Sheet, and every pick is saved back to it |
-| Every player's CA tier, EHB, Slayer level and CoX, CM, ToB, HMT, ToA and TFA KC | Stats come from Wise Old Man for everyone on the sheet, in the clan chat or not |
-| New picks flash in the team's color | Choose snake, round robin or free pick, and undo any change, even a reset |
-
-[Live site](https://astroferrous.github.io/OSRS-Team-Draft/) · [Repo](https://github.com/astroferrous/OSRS-Team-Draft)
 
 </details>
 

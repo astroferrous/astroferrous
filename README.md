@@ -23,7 +23,7 @@
 
 ### OSRS community events and tools
 
-Clan and event websites and tools I designed and built for OSRS clans. Click a banner to see screenshots and links:
+Websites and tools I designed and built for OSRS clans and their events. Click a banner to see screenshots and links:
 
 <details>
 <summary><a name="clansite"><img src="banner-clansite.png" alt="LoanSharks Clan Site: leaderboards, PvM, CAs, Shark Score and events, updated hourly" width="96%"></a></summary>

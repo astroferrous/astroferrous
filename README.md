@@ -333,6 +333,44 @@ A clickable concept with sample teams and drops.
 </details>
 
 <details>
+<summary><a name="character"><img src="banner-character.png" alt="OSRS Character Builder: any look, any item, real in-game models" width="96%"></a></summary>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Character-Builder/">
+    <img src="character-builder.png" alt="Character builder: a 3D character in Torva armor, with the look and color options on the left, worn gear and item search on the right, and emotes and picture options below">
+  </a>
+  <br><sub><b>Builder</b>: pick a look, search for gear and turn the character around in 3D</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Character-Builder/">
+    <img src="character-look.png" alt="Look options: body type, hair, facial hair, top, sleeves, wrists, bottoms and shoes, with the in-game colors, beside a character with a high ponytail">
+  </a>
+  <br><sub><b>Look and pose</b>: the game's own styles and colors, with 43 emotes</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://astroferrous.github.io/OSRS-Character-Builder/">
+    <img src="character-pictures.png" alt="Six profile pictures made with the builder, each a different character on a different background color">
+  </a>
+  <br><sub><b>Pictures</b>: head and shoulders or full body, on any background color or none</sub>
+</td>
+</tr>
+</table>
+
+| For players | Behind the scenes |
+|---|---|
+| Wear any of 5,568 items, found by name or slot | A Python tool reads the models, icons, colors and animations from the game's own files |
+| Stand, walk, run or emote, and pause on the exact frame you want | The game's rules apply: helmets hide hair, and two-handed weapons clear the shield |
+| Download a picture up to 2048 pixels wide, or share the character as a link | One command rebuilds the data after a game update |
+
+[Live site](https://astroferrous.github.io/OSRS-Character-Builder/) · [Repo](https://github.com/astroferrous/OSRS-Character-Builder)
+
+</details>
+
+<details>
 <summary><a name="soulbane"><img src="banner-soulbane.png" alt="SoulBane PB Leaderboard: raid, wave and boss leaderboards, with the four raid mega-rares over a graveyard" width="96%"></a></summary>
 
 <table>
